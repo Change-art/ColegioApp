@@ -1,0 +1,7 @@
+{
+  "name": "ColegioApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
